@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "Version": 2,
+  "Version": 3,
   "CanvasUrl": "https://canvas.hws.edu/",
   "PositUrl": "https://posit.cloud/",
   "SaveIntervalSeconds": 60,
@@ -10,7 +10,7 @@
   "Allowlists": [
     {
       "Id": "canvas",
-      "Sha256": "272f10214959ceaf2a66eda79bc38192ab5872c6433e1facaa88564e21df6744"
+      "Sha256": "d7c775f24c789859ae3c285b6e1b17063ac822b4460d3fc4a1261649d8e18383"
     },
     {
       "Id": "posit",

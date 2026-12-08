@@ -1,9 +1,10 @@
 {
   "Id": "canvas",
-  "Version": 1,
+  "Version": 2,
   "Description": "Beta 3 narrow starter scope; exact exam/login hosts and explicitly reviewed authentication subdomains. Validate complete sign-in and exam/project flow on the testing laptop.",
   "UrlPatterns": [
     "https://canvas.hws.edu",
+    "https://.d9954ed8-ce76-4766-8523-a2b1edf6f657.iad.login.instructure.com",
     "https://sso.canvaslms.com",
     "https://sso.hws.edu",
     "https://login.microsoftonline.com",
